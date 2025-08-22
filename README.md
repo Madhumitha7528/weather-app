@@ -1,12 +1,35 @@
-# React + Vite
+🌤 Weather App
+A simple Weather App built with React + Vite and styled using TailwindCSS.
+It fetches real-time weather data from the OpenWeatherMap API.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Features
+Search for weather by city name
 
-Currently, two official plugins are available:
+Displays:
+🌡 Temperature (°C)
+🌥 Weather condition & description
+🖼 Weather icon
+Default weather shown on first load (London)
+Responsive UI with TailwindCSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🛠 Tech Stack
+React (UI Library)
+Vite (Build Tool)
+TailwindCSS (Styling)
+Axios (API requests)
 
-## Expanding the ESLint configuration
+🔗 Live Website
+👉 https://weather-app-chi-ochre-22.vercel.app/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📂 Project Structure
+weather-app/
+├── index.html
+├── package.json
+├── postcss.config.js
+├── tailwind.config.js
+├── vite.config.js
+├── /public
+└── /src
+    ├── App.jsx
+    ├── index.css
+    └── main.jsx
